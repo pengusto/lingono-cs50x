@@ -1,6 +1,6 @@
 # Lingono
 
-#### Video Demo: TODO
+#### Video Demo: https://www.youtube.com/watch?v=xFPF7vz54h0
 
 #### Description:
 
