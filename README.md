@@ -1,7 +1,5 @@
 # Lingono
 
-#### Video Demo: https://www.youtube.com/watch?v=xFPF7vz54h0
-
 #### Description:
 
 Lingono is a small Japanese-to-English vocabulary app. A learner sees a Japanese word written in kana, types the English answer, and gets feedback immediately. The app then decides when that card should appear again.
