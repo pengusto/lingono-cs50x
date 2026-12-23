@@ -1,4 +1,16 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="readme-assets/pengusto-banner-dark.jpg">
+  <img src="readme-assets/pengusto-banner-light.jpg" alt="Penguin banner for Lingono" width="100%">
+</picture>
+
 # Lingono
+
+## What is this?
+
+A small app for learning Japanese words. It shows a word, you type the English meaning, and it tells you right away whether you were correct.
+
+- Words you find hard come back sooner, words you know come back later
+- Three ready-made sets: basic vocabulary, useful phrases and irregular verbs
 
 #### Description:
 
