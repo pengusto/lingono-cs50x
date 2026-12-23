@@ -12,6 +12,8 @@ A small app for learning Japanese words. It shows a word, you type the English m
 - Words you find hard come back sooner, words you know come back later
 - Three ready-made sets: basic vocabulary, useful phrases and irregular verbs
 
+## Technical details
+
 #### Description:
 
 Lingono is a small Japanese-to-English vocabulary app. A learner sees a Japanese word written in kana, types the English answer, and gets feedback immediately. The app then decides when that card should appear again.
